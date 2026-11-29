@@ -1,5 +1,7 @@
 # Erdős Problem 503 in $\mathbb{R}^2$ (Kelly's Theorem on Planar Isosceles Sets) in Lean 4
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24642419.svg)](https://doi.org/10.5281/zenodo.24642419)
+
 A complete, sorry-free Lean 4 (`v4.35.0-rc2` / Mathlib `v4.35.0-rc2`) formalization of Kelly's (1947) theorem (Erdős Problem 503 in dimension 2):
 
 > **Theorem (`Erdos503.erdos_503.variants.R2`).**
