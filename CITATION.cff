@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+type: software
+title: "Erdős Problem 503 in ℝ² (Kelly's Theorem on Planar Isosceles Sets, 1947) in Lean 4"
+authors:
+  - family-names: "Yoo"
+    given-names: "Eonwoo"
+    orcid: "https://orcid.org/0009-0007-9145-8904"
+repository-code: "https://github.com/yooeonwoo/erdos-503-r2-lean"
+url: "https://github.com/yooeonwoo/erdos-503-r2-lean"
+license: Apache-2.0
+version: "1.0.0"
+date-released: "2026-11-29"
+identifiers:
+  - type: url
+    value: "https://palomar-registry.org/entry?id=PALOMAR-2026-11-28-000102&version=1"
+    description: "Palomar registry record PALOMAR-2026-11-28-000102 (version 1)"
+abstract: >-
+  A complete, sorry-free Lean 4 / Mathlib formalization proving Kelly's 1947
+  theorem (Erdős Problem 503 in dimension 2): the maximum cardinality of a
+  subset A of R^2 in which every three distinct points determine an isosceles
+  triangle is 6. This matches Erdos503.erdos_503.variants.R2 and its supporting
+  definitions Set.Triplewise, IsIsosceles, and Set.IsIsosceles from
+  google-deepmind/formal-conjectures verbatim in both namespace and type. The
+  lower bound realizes a regular pentagon plus its center in oblique
+  coordinates. For the upper bound, coloring pairs by squared distance gives a
+  rainbow-free (Gallai) edge coloring; either at most two distances occur (ruled
+  out for 7 planar points by a quadratic moment linear-independence argument),
+  or a proper subset of at least 2 points has uniform distances to each exterior
+  vertex, which places the exterior on a perpendicular bisector and forces
+  either two intersecting circles or 6 isosceles points on a single circle, both
+  impossible.
+keywords:
+  - "Lean 4"
+  - "Mathlib"
+  - "formal verification"
+  - "formalized mathematics"
+  - "Erdős Problem 503"
+  - "isosceles sets"
+  - "discrete geometry"

@@ -1,0 +1,40 @@
+{
+  "title": "Erdős Problem 503 in ℝ² (Kelly's Theorem on Planar Isosceles Sets, 1947) in Lean 4",
+  "description": "<p>A complete, sorry-free Lean 4 / Mathlib formalization proving Kelly's 1947 theorem (Erdős Problem 503 in dimension 2): the maximum cardinality of a subset A of R^2 in which every three distinct points determine an isosceles triangle is 6. This matches Erdos503.erdos_503.variants.R2 and its supporting definitions Set.Triplewise, IsIsosceles, and Set.IsIsosceles from google-deepmind/formal-conjectures verbatim in both namespace and type. The lower bound realizes a regular pentagon plus its center in oblique coordinates. For the upper bound, coloring pairs by squared distance gives a rainbow-free (Gallai) edge coloring; either at most two distances occur (ruled out for 7 planar points by a quadratic moment linear-independence argument), or a proper subset of at least 2 points has uniform distances to each exterior vertex, which places the exterior on a perpendicular bisector and forces either two intersecting circles or 6 isosceles points on a single circle, both impossible.</p>\n<p>Palomar registry record: <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-11-28-000102&amp;version=1\">PALOMAR-2026-11-28-000102</a> (version 1), registered at source commit <code>70dcfcc4632efbc693358fcd306496b7f9c4141f</code>. Release v1.0.0 adds only the citation metadata files (.zenodo.json, CITATION.cff) on top of that commit; the Lean sources are unchanged.</p>\n<p>Classification: arXiv math.MG, math.CO; MSC2020 52C10, 51K05, 05C55.</p>\n<p>Sources: Paul Erdős, L. M. Kelly, “Elementary Problems and Solutions: Solutions: E735” (https://doi.org/10.2307/2304710) [adapted]; Zoltán Kovács, “A note on Erdős's mysterious remark” (https://arxiv.org/abs/2412.05190) [background]; Thomas Bloom, “Erdős Problem 503” (https://www.erdosproblems.com/503) [background].</p>\n<p>Developed with AI assistance under human direction; models, tooling and contributor roles are documented in the automation section of formalization.yaml and in the README.</p>",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "Apache-2.0",
+  "creators": [
+    {
+      "name": "Yoo, Eonwoo",
+      "orcid": "0009-0007-9145-8904"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "formal verification",
+    "formalized mathematics",
+    "Erdős Problem 503",
+    "isosceles sets",
+    "discrete geometry"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.2307/2304710",
+      "relation": "isDerivedFrom"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2412.05190",
+      "relation": "references"
+    },
+    {
+      "identifier": "https://www.erdosproblems.com/503",
+      "relation": "references"
+    },
+    {
+      "identifier": "https://palomar-registry.org/entry?id=PALOMAR-2026-11-28-000102&version=1",
+      "relation": "isDescribedBy"
+    }
+  ]
+}
